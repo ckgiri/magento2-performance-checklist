@@ -525,6 +525,11 @@ Yes. It only reads configuration (`bin/magento ... :show`, `php -i`, grep) and c
 - [Redis for cache and sessions](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cache/redis/config-redis)
 - [Core Web Vitals (web.dev)](https://web.dev/articles/vitals)
 
+## 🔗 Related checklists
+
+- 🔒 [Magento 2 Security Checklist](https://github.com/ckgiri/magento2-security-checklist)
+- 🔍 [Magento 2 SEO Checklist](https://github.com/ckgiri/magento2-seo-checklist)
+
 ---
 
 ## 🤝 Contributing
